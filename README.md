@@ -1,5 +1,7 @@
 # Flood Susceptibility ML
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24798987.svg)](https://doi.org/10.5281/zenodo.24798987)
+
 Leakage-aware classical machine learning for flood susceptibility mapping under a strict spatial holdout.
 
 ## Revision pipeline (December 2026), which supersedes the results below
@@ -29,7 +31,7 @@ ensembles 0.651–0.663 ROC-AUC vs 0.679–0.684 under random CV. Boundary: `dat
 | `outputs/revision/` | Cross-validation fold metrics and predictions, summary tables, SHAP values, figures |
 | `outputs/rasters/` | Final Extra Trees probability, Jenks classes, uncertainty (SD), and area of applicability |
 
-Please cite the Zenodo archive of this repository (see `CITATION.cff`) and the related article.
+Please cite the Zenodo archive of this repository, https://doi.org/10.5281/zenodo.24798987 (see `CITATION.cff`), and the related article.
 
 ## Scope
 

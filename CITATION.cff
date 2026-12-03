@@ -13,6 +13,7 @@ authors:
     given-names: Md. Aftabur
     affiliation: "Department of Civil Engineering, Chittagong University of Engineering & Technology"
 version: 1.1.0
+doi: 10.5281/zenodo.24798987
 date-released: 2026-12-04
 license: MIT
 repository-code: "https://github.com/shafiqmahmud404/ml_flood_susceptibility_mapping"
