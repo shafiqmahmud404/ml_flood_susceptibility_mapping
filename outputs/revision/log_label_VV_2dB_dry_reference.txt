@@ -1,0 +1,11 @@
+﻿{'sampled_points': 15000, 'missing_target_dropped': 13, 'outside_study_area_dropped': 4, 'duplicate_30m_cell_dropped': 25, 'final_samples': 14958, 'flood_samples': 5457, 'non_flood_samples': 9501, 'positive_rate': 0.3648215002005616, 'rows_with_any_missing_feature': 8}
+[label_VV_2dB_dry_reference] Extra Trees            fold 0: AUC 0.757 AP 0.637 (54.7s, buffer removed 907)
+[label_VV_2dB_dry_reference] Extra Trees            fold 1: AUC 0.821 AP 0.760 (47.9s, buffer removed 1371)
+[label_VV_2dB_dry_reference] Extra Trees            fold 2: AUC 0.847 AP 0.773 (38.8s, buffer removed 2185)
+[label_VV_2dB_dry_reference] Extra Trees            fold 3: AUC 0.852 AP 0.739 (41.3s, buffer removed 1518)
+[label_VV_2dB_dry_reference] Extra Trees            fold 4: AUC 0.853 AP 0.773 (40.1s, buffer removed 1853)
+[label_VV_2dB_dry_reference] Extra Trees            fold 5: AUC 0.826 AP 0.712 (36.8s, buffer removed 2171)
+[label_VV_2dB_dry_reference] Extra Trees            fold 6: AUC 0.781 AP 0.660 (41.6s, buffer removed 1278)
+[label_VV_2dB_dry_reference] Extra Trees            fold 7: AUC 0.791 AP 0.679 (31.2s, buffer removed 3195)
+[label_VV_2dB_dry_reference] Extra Trees            fold 8: AUC 0.875 AP 0.756 (39.3s, buffer removed 714)
+[label_VV_2dB_dry_reference] Extra Trees            fold 9: AUC 0.814 AP 0.623 (31.4s, buffer removed 1916)

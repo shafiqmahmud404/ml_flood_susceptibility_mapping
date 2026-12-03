@@ -1,0 +1,11 @@
+{
+  "Decision Tree": "max_depth: {4, 6, 8, 10, 14, 20, None}; min_samples_leaf: integer [5, 199]; criterion: {gini, entropy}",
+  "Random Forest": "max_features: {sqrt, 0.3, 0.5}; min_samples_leaf: {1, 2, 4, 8, 16, 32}; max_depth: {None, 8, 12, 20}",
+  "Extra Trees": "max_features: {sqrt, 0.3, 0.5, 0.8}; min_samples_leaf: {1, 2, 4, 8, 16, 32}; max_depth: {None, 8, 12, 20}",
+  "AdaBoost": "n_estimators: integer [100, 499]; learning_rate: log-uniform [0.01, 0.5]; base max_depth: {1, 2, 3}",
+  "Gradient Boosting": "n_estimators: integer [100, 499]; learning_rate: log-uniform [0.01, 0.2]; max_depth: {2, 3, 4, 5}; subsample: uniform [0.6, 1]; min_samples_leaf: integer [5, 99]",
+  "HistGradientBoosting": "max_iter: integer [100, 599]; learning_rate: log-uniform [0.01, 0.2]; max_leaf_nodes: {15, 31, 63}; min_samples_leaf: integer [10, 149]; l2_regularization: log-uniform [0.001, 10]",
+  "XGBoost": "n_estimators: integer [150, 799]; learning_rate: log-uniform [0.01, 0.2]; max_depth: integer [2, 8]; min_child_weight: integer [1, 19]; subsample: uniform [0.6, 1]; colsample_bytree: uniform [0.5, 1]; reg_lambda: log-uniform [0.1, 20]",
+  "LightGBM": "n_estimators: integer [150, 799]; learning_rate: log-uniform [0.01, 0.2]; num_leaves: integer [7, 127]; min_child_samples: integer [10, 149]; subsample: uniform [0.6, 1]; colsample_bytree: uniform [0.5, 1]; reg_lambda: log-uniform [0.001, 20]",
+  "CatBoost": "iterations: integer [200, 799]; learning_rate: log-uniform [0.01, 0.2]; depth: integer [3, 8]; l2_leaf_reg: log-uniform [1, 20]"
+}

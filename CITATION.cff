@@ -1,10 +1,25 @@
 cff-version: 1.2.0
-title: "Flood Susceptibility ML"
-message: "If you use this repository, please cite the software and the related conference manuscript."
+title: "Code and data for: Spatial Leakage in Flood Susceptibility Mapping: Evidence from Nested Spatial Cross-Validation in the Greater Noakhali Delta, Bangladesh"
+message: "If you use this code or data, please cite this archive and the related article."
 type: software
 authors:
-  - name: "Flood Susceptibility ML Project Team"
-version: 1.0.0
-date-released: 2026-03-18
+  - family-names: Mahmud
+    given-names: Shafiq
+    affiliation: "Department of Urban and Regional Planning, Chittagong University of Engineering & Technology"
+  - family-names: Murad
+    given-names: Golam
+    affiliation: "River-Coastal Science and Engineering, Tulane University"
+  - family-names: Rahman
+    given-names: Md. Aftabur
+    affiliation: "Department of Civil Engineering, Chittagong University of Engineering & Technology"
+version: 1.1.0
+date-released: 2026-12-04
 license: MIT
-repository-code: "https://github.com/your-org/flood-susceptibility-ml"
+repository-code: "https://github.com/shafiqmahmud404/ml_flood_susceptibility_mapping"
+keywords:
+  - flood susceptibility mapping
+  - spatial cross-validation
+  - spatial data leakage
+  - machine learning
+  - Sentinel-1
+  - Bangladesh

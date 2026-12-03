@@ -1,0 +1,213 @@
+﻿         tag                model       roc_auc average_precision            f1           mcc
+ nested_10km             AdaBoost 0.657 ± 0.027     0.403 ± 0.052 0.475 ± 0.053 0.215 ± 0.055
+ nested_10km             CatBoost 0.663 ± 0.030     0.420 ± 0.053 0.475 ± 0.052 0.216 ± 0.054
+ nested_10km        Decision Tree 0.639 ± 0.036     0.389 ± 0.058 0.461 ± 0.057 0.177 ± 0.072
+ nested_10km          Extra Trees 0.660 ± 0.029     0.425 ± 0.053 0.483 ± 0.045 0.232 ± 0.045
+ nested_10km    Gradient Boosting 0.658 ± 0.033     0.408 ± 0.050 0.471 ± 0.055 0.207 ± 0.058
+ nested_10km HistGradientBoosting 0.656 ± 0.034     0.409 ± 0.053 0.474 ± 0.054 0.200 ± 0.052
+ nested_10km             LightGBM 0.651 ± 0.032     0.405 ± 0.055 0.468 ± 0.046 0.195 ± 0.051
+ nested_10km        Random Forest 0.656 ± 0.032     0.409 ± 0.051 0.477 ± 0.048 0.219 ± 0.053
+ nested_10km              XGBoost 0.653 ± 0.030     0.404 ± 0.058 0.476 ± 0.052 0.211 ± 0.051
+      random             AdaBoost 0.679 ± 0.008     0.437 ± 0.015 0.488 ± 0.008 0.241 ± 0.014
+      random             CatBoost 0.682 ± 0.013     0.460 ± 0.023 0.485 ± 0.009 0.229 ± 0.017
+      random        Decision Tree 0.612 ± 0.020     0.382 ± 0.024 0.442 ± 0.011 0.112 ± 0.025
+      random          Extra Trees 0.680 ± 0.012     0.450 ± 0.019 0.494 ± 0.011 0.251 ± 0.017
+      random    Gradient Boosting 0.681 ± 0.009     0.448 ± 0.018 0.490 ± 0.009 0.240 ± 0.013
+      random HistGradientBoosting 0.684 ± 0.008     0.453 ± 0.019 0.472 ± 0.010 0.185 ± 0.025
+      random             LightGBM 0.679 ± 0.010     0.453 ± 0.019 0.483 ± 0.011 0.218 ± 0.025
+      random        Random Forest 0.680 ± 0.011     0.455 ± 0.019 0.486 ± 0.007 0.239 ± 0.011
+      random              XGBoost 0.681 ± 0.009     0.456 ± 0.020 0.488 ± 0.013 0.234 ± 0.023
+spatial_10km             AdaBoost 0.658 ± 0.027     0.401 ± 0.053 0.475 ± 0.048 0.210 ± 0.040
+spatial_10km             CatBoost 0.651 ± 0.027     0.410 ± 0.056 0.470 ± 0.048 0.194 ± 0.054
+spatial_10km        Decision Tree 0.584 ± 0.026     0.346 ± 0.049 0.434 ± 0.050 0.080 ± 0.038
+spatial_10km          Extra Trees 0.655 ± 0.032     0.412 ± 0.052 0.480 ± 0.049 0.223 ± 0.051
+spatial_10km    Gradient Boosting 0.652 ± 0.027     0.402 ± 0.050 0.473 ± 0.053 0.204 ± 0.045
+spatial_10km HistGradientBoosting 0.652 ± 0.035     0.408 ± 0.053 0.450 ± 0.053 0.125 ± 0.042
+spatial_10km             LightGBM 0.642 ± 0.030     0.395 ± 0.056 0.464 ± 0.051 0.176 ± 0.041
+spatial_10km        Random Forest 0.651 ± 0.032     0.405 ± 0.050 0.471 ± 0.049 0.203 ± 0.050
+spatial_10km              XGBoost 0.645 ± 0.031     0.402 ± 0.057 0.467 ± 0.050 0.186 ± 0.041
+spatial_20km             AdaBoost 0.648 ± 0.065     0.386 ± 0.109 0.448 ± 0.120 0.201 ± 0.115
+spatial_20km             CatBoost 0.640 ± 0.070     0.403 ± 0.112 0.451 ± 0.120 0.189 ± 0.123
+spatial_20km        Decision Tree 0.599 ± 0.086     0.342 ± 0.105 0.411 ± 0.095 0.109 ± 0.086
+spatial_20km          Extra Trees 0.632 ± 0.079     0.394 ± 0.120 0.465 ± 0.113 0.225 ± 0.138
+spatial_20km    Gradient Boosting 0.636 ± 0.070     0.382 ± 0.117 0.450 ± 0.124 0.194 ± 0.132
+spatial_20km HistGradientBoosting 0.635 ± 0.073     0.387 ± 0.122 0.438 ± 0.109 0.145 ± 0.095
+spatial_20km             LightGBM 0.635 ± 0.075     0.390 ± 0.117 0.446 ± 0.117 0.177 ± 0.123
+spatial_20km        Random Forest 0.637 ± 0.076     0.393 ± 0.120 0.453 ± 0.116 0.199 ± 0.132
+spatial_20km              XGBoost 0.637 ± 0.071     0.397 ± 0.111 0.457 ± 0.116 0.200 ± 0.130
+ spatial_5km             AdaBoost 0.664 ± 0.015     0.399 ± 0.040 0.480 ± 0.034 0.229 ± 0.032
+ spatial_5km             CatBoost 0.655 ± 0.015     0.409 ± 0.041 0.472 ± 0.031 0.198 ± 0.020
+ spatial_5km        Decision Tree 0.595 ± 0.024     0.358 ± 0.041 0.437 ± 0.025 0.107 ± 0.021
+ spatial_5km          Extra Trees 0.662 ± 0.019     0.418 ± 0.043 0.480 ± 0.037 0.226 ± 0.035
+ spatial_5km    Gradient Boosting 0.656 ± 0.016     0.406 ± 0.035 0.478 ± 0.030 0.218 ± 0.022
+ spatial_5km HistGradientBoosting 0.641 ± 0.023     0.400 ± 0.048 0.456 ± 0.028 0.153 ± 0.014
+ spatial_5km             LightGBM 0.647 ± 0.014     0.401 ± 0.033 0.468 ± 0.027 0.187 ± 0.014
+ spatial_5km        Random Forest 0.656 ± 0.017     0.408 ± 0.044 0.474 ± 0.033 0.211 ± 0.030
+ spatial_5km              XGBoost 0.653 ± 0.017     0.404 ± 0.039 0.472 ± 0.031 0.200 ± 0.018
+{
+  "friedman_nemenyi": [
+    {
+      "metric": "average_precision",
+      "chi2": 24.720000000000027,
+      "p_value": 0.0017337450431429264,
+      "critical_difference": 3.7991585910567087,
+      "mean_ranks": {
+        "Extra Trees": 2.6,
+        "CatBoost": 2.9,
+        "Random Forest": 4.8,
+        "AdaBoost": 5.0,
+        "Gradient Boosting": 5.2,
+        "HistGradientBoosting": 5.2,
+        "LightGBM": 5.7,
+        "XGBoost": 6.0,
+        "Decision Tree": 7.6
+      }
+    },
+    {
+      "metric": "roc_auc",
+      "chi2": 32.64000000000004,
+      "p_value": 7.149794870722561e-05,
+      "critical_difference": 3.7991585910567087,
+      "mean_ranks": {
+        "CatBoost": 2.4,
+        "Gradient Boosting": 3.6,
+        "Extra Trees": 3.7,
+        "AdaBoost": 4.4,
+        "HistGradientBoosting": 5.1,
+        "Random Forest": 5.2,
+        "XGBoost": 5.5,
+        "LightGBM": 7.1,
+        "Decision Tree": 8.0
+      }
+    },
+    {
+      "metric": "f1",
+      "chi2": 25.57333333333338,
+      "p_value": 0.0012421531246904918,
+      "critical_difference": 3.7991585910567087,
+      "mean_ranks": {
+        "Extra Trees": 2.7,
+        "AdaBoost": 4.2,
+        "Random Forest": 4.3,
+        "HistGradientBoosting": 4.4,
+        "XGBoost": 4.4,
+        "CatBoost": 4.7,
+        "Gradient Boosting": 5.5,
+        "LightGBM": 7.1,
+        "Decision Tree": 7.7
+      }
+    },
+    {
+      "metric": "mcc",
+      "chi2": 29.066666666666663,
+      "p_value": 0.00030866799293820246,
+      "critical_difference": 3.7991585910567087,
+      "mean_ranks": {
+        "Extra Trees": 2.4,
+        "Random Forest": 3.5,
+        "AdaBoost": 4.2,
+        "CatBoost": 4.2,
+        "XGBoost": 4.7,
+        "Gradient Boosting": 5.3,
+        "HistGradientBoosting": 6.4,
+        "LightGBM": 6.9,
+        "Decision Tree": 7.4
+      }
+    }
+  ],
+  "wilcoxon_top_two": [
+    {
+      "metric": "average_precision",
+      "model_a": "Extra Trees",
+      "model_b": "CatBoost",
+      "mean_difference": 0.004589423788697677,
+      "sd_difference": 0.017263468542168037,
+      "wilcoxon_W": 23.0,
+      "p_value": 0.6953125
+    },
+    {
+      "metric": "roc_auc",
+      "model_a": "Extra Trees",
+      "model_b": "CatBoost",
+      "mean_difference": -0.0024930883065963473,
+      "sd_difference": 0.006324855025272875,
+      "wilcoxon_W": 14.0,
+      "p_value": 0.193359375
+    },
+    {
+      "metric": "f1",
+      "model_a": "Extra Trees",
+      "model_b": "CatBoost",
+      "mean_difference": 0.007856561385873252,
+      "sd_difference": 0.011404247865079747,
+      "wilcoxon_W": 9.0,
+      "p_value": 0.064453125
+    },
+    {
+      "metric": "mcc",
+      "model_a": "Extra Trees",
+      "model_b": "CatBoost",
+      "mean_difference": 0.015334041966076437,
+      "sd_difference": 0.022140408729361242,
+      "wilcoxon_W": 9.0,
+      "p_value": 0.064453125
+    }
+  ],
+  "wilcoxon_rf_vs_xgb": [
+    {
+      "metric": "average_precision",
+      "model_a": "Random Forest",
+      "model_b": "XGBoost",
+      "mean_difference": 0.005136944546479521,
+      "sd_difference": 0.018425524677785257,
+      "wilcoxon_W": 19.0,
+      "p_value": 0.431640625
+    },
+    {
+      "metric": "roc_auc",
+      "model_a": "Random Forest",
+      "model_b": "XGBoost",
+      "mean_difference": 0.0029679646793026706,
+      "sd_difference": 0.006743298642224286,
+      "wilcoxon_W": 16.0,
+      "p_value": 0.275390625
+    },
+    {
+      "metric": "f1",
+      "model_a": "Random Forest",
+      "model_b": "XGBoost",
+      "mean_difference": 0.0011230912681503002,
+      "sd_difference": 0.01097520063397494,
+      "wilcoxon_W": 24.0,
+      "p_value": 0.76953125
+    },
+    {
+      "metric": "mcc",
+      "model_a": "Random Forest",
+      "model_b": "XGBoost",
+      "mean_difference": 0.008685532301917091,
+      "sd_difference": 0.021999438345890156,
+      "wilcoxon_W": 14.0,
+      "p_value": 0.193359375
+    }
+  ],
+  "leakage_gap_mean": {
+    "roc_auc_mean": 0.029644954817495947,
+    "average_precision_mean": 0.045936615374376405
+  }
+}
+ fold  n_train  n_buffer_removed  n_test  test_prevalence
+    0    12033              1684    1242         0.297101
+    1    11656              1864    1439         0.318972
+    2    10443              2329    2187         0.250114
+    3    13301               909     749         0.273698
+    4    12727              1220    1012         0.231225
+    5    11011              1843    2105         0.306888
+    6    12637              1117    1205         0.358506
+    7    12206              1381    1372         0.224490
+    8    11590              1836    1533         0.257012
+    9    10730              2114    2115         0.238298
+                                 distribution    median_m       p90_m  W_vs_prediction
+               Prediction locations → samples  278.724547  563.389829         0.000000
+               CV test → training (random CV)  264.651761  537.187994        14.721860
+CV test → training (spatial CV, 10 km blocks) 1941.086779 4136.088867      1854.208642

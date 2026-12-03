@@ -1,0 +1,14 @@
+﻿{'sampled_points': 15000, 'missing_target_dropped': 12, 'outside_study_area_dropped': 4, 'duplicate_30m_cell_dropped': 25, 'final_samples': 14959, 'flood_samples': 4098, 'non_flood_samples': 10861, 'positive_rate': 0.27394879336854067, 'rows_with_any_missing_feature': 8}
+{'Noakhali': 4990, 'Lakshmipur': 4988, 'Feni': 4981}
+[district] Baseline: LULC only    fold 0: AUC 0.615 AP 0.414 (7.6s, buffer removed 300)
+[district] Baseline: LULC only    fold 1: AUC 0.711 AP 0.376 (2.9s, buffer removed 448)
+[district] Baseline: LULC only    fold 2: AUC 0.608 AP 0.312 (2.6s, buffer removed 1782)
+[district] Baseline: HAND + LULC  fold 0: AUC 0.617 AP 0.427 (18.8s, buffer removed 300)
+[district] Baseline: HAND + LULC  fold 1: AUC 0.699 AP 0.371 (21.1s, buffer removed 448)
+[district] Baseline: HAND + LULC  fold 2: AUC 0.605 AP 0.312 (19.5s, buffer removed 1782)
+[district] Baseline: logistic regression fold 0: AUC 0.598 AP 0.390 (3.7s, buffer removed 300)
+[district] Baseline: logistic regression fold 1: AUC 0.709 AP 0.411 (3.7s, buffer removed 448)
+[district] Baseline: logistic regression fold 2: AUC 0.599 AP 0.302 (3.4s, buffer removed 1782)
+[district] Baseline: coordinates only fold 0: AUC 0.488 AP 0.356 (36.7s, buffer removed 300)
+[district] Baseline: coordinates only fold 1: AUC 0.497 AP 0.233 (30.9s, buffer removed 448)
+[district] Baseline: coordinates only fold 2: AUC 0.460 AP 0.237 (29.3s, buffer removed 1782)

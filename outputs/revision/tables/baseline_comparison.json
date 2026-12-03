@@ -1,0 +1,98 @@
+{
+ "Extra Trees - Baseline: LULC only [average_precision]": {
+  "diff": 0.0579,
+  "wins": 10,
+  "p_corr": 0.0071,
+  "p_wilcoxon": 0.002
+ },
+ "Extra Trees - Baseline: LULC only [roc_auc]": {
+  "diff": 0.0162,
+  "wins": 9,
+  "p_corr": 0.0476,
+  "p_wilcoxon": 0.0039
+ },
+ "CatBoost - Baseline: LULC only [average_precision]": {
+  "diff": 0.0533,
+  "wins": 10,
+  "p_corr": 0.0014,
+  "p_wilcoxon": 0.002
+ },
+ "CatBoost - Baseline: LULC only [roc_auc]": {
+  "diff": 0.0187,
+  "wins": 9,
+  "p_corr": 0.042,
+  "p_wilcoxon": 0.0039
+ },
+ "Extra Trees - Baseline: HAND + LULC [average_precision]": {
+  "diff": 0.0519,
+  "wins": 9,
+  "p_corr": 0.0214,
+  "p_wilcoxon": 0.0039
+ },
+ "Extra Trees - Baseline: HAND + LULC [roc_auc]": {
+  "diff": 0.021,
+  "wins": 10,
+  "p_corr": 0.0129,
+  "p_wilcoxon": 0.002
+ },
+ "CatBoost - Baseline: HAND + LULC [average_precision]": {
+  "diff": 0.0473,
+  "wins": 9,
+  "p_corr": 0.0084,
+  "p_wilcoxon": 0.0039
+ },
+ "CatBoost - Baseline: HAND + LULC [roc_auc]": {
+  "diff": 0.0235,
+  "wins": 10,
+  "p_corr": 0.0095,
+  "p_wilcoxon": 0.002
+ },
+ "Extra Trees - Baseline: logistic regression [average_precision]": {
+  "diff": 0.0594,
+  "wins": 9,
+  "p_corr": 0.048,
+  "p_wilcoxon": 0.0039
+ },
+ "Extra Trees - Baseline: logistic regression [roc_auc]": {
+  "diff": 0.0244,
+  "wins": 10,
+  "p_corr": 0.0685,
+  "p_wilcoxon": 0.002
+ },
+ "CatBoost - Baseline: logistic regression [average_precision]": {
+  "diff": 0.0548,
+  "wins": 9,
+  "p_corr": 0.0263,
+  "p_wilcoxon": 0.0039
+ },
+ "CatBoost - Baseline: logistic regression [roc_auc]": {
+  "diff": 0.0269,
+  "wins": 9,
+  "p_corr": 0.0622,
+  "p_wilcoxon": 0.0059
+ },
+ "Extra Trees - Baseline: coordinates only [average_precision]": {
+  "diff": 0.0908,
+  "wins": 10,
+  "p_corr": 0.0023,
+  "p_wilcoxon": 0.002
+ },
+ "Extra Trees - Baseline: coordinates only [roc_auc]": {
+  "diff": 0.0967,
+  "wins": 10,
+  "p_corr": 0.0061,
+  "p_wilcoxon": 0.002
+ },
+ "CatBoost - Baseline: coordinates only [average_precision]": {
+  "diff": 0.0862,
+  "wins": 10,
+  "p_corr": 0.0039,
+  "p_wilcoxon": 0.002
+ },
+ "CatBoost - Baseline: coordinates only [roc_auc]": {
+  "diff": 0.0992,
+  "wins": 10,
+  "p_corr": 0.0039,
+  "p_wilcoxon": 0.002
+ }
+}

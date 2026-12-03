@@ -1,0 +1,62 @@
+﻿reusing tuned model {'model': 'Extra Trees', 'best_params': {'min_samples_leaf': 16, 'max_features': 0.5, 'max_depth': 8}, 'inner_spatial_cv_ap': 0.4383927807773921, 'threshold_max_f1_spatial_oof': 0.4749999999999999}
+{
+  "model": "Extra Trees",
+  "best_params": {
+    "min_samples_leaf": 16,
+    "max_features": 0.5,
+    "max_depth": 8
+  },
+  "inner_spatial_cv_ap": 0.4383927807773921,
+  "threshold_max_f1_spatial_oof": 0.4749999999999999
+}
+             label  mean_abs_shap
+LULC (all classes)       0.127951
+     Precipitation       0.016513
+              NDVI       0.014641
+  Distance to road       0.004083
+  Drainage density       0.002967
+               TWI       0.002744
+         Elevation       0.002711
+              HAND       0.002119
+      Aspect (cos)       0.002030
+ Distance to river       0.001291
+      Aspect (sin)       0.001278
+               SPI       0.001171
+             Slope       0.000906
+         Curvature       0.000553
+reusing uncertainty raster
+    class  prob_min  prob_max  area_km2  area_pct  sar_flood_pixels_pct  flooded_fraction_in_class  frequency_ratio
+ Very low  0.152750  0.331553  880.2459 18.225540              9.070297                   0.127772         0.497670
+      Low  0.331553  0.447775 1622.6613 33.597292             24.925619                   0.190493         0.741894
+ Moderate  0.447775  0.566237  619.3269 12.823198             11.790667                   0.236443         0.919480
+     High  0.566237  0.679922 1504.5696 31.152197             44.731688                   0.368858         1.435908
+Very high  0.679922  0.841336  202.9347  4.201774              9.481728                   0.580019         2.256601
+{
+  "model": "Extra Trees",
+  "best_params": {
+    "min_samples_leaf": 16,
+    "max_features": 0.5,
+    "max_depth": 8
+  },
+  "inner_spatial_cv_ap": 0.4383927807773921,
+  "threshold_max_f1_spatial_oof": 0.4749999999999999,
+  "shap_sanity_mean_by_lulc": {
+    "Built area": -0.0992893797386989,
+    "Crops": 0.1327956413860262,
+    "Flooded vegetation": 0.0486121642780716,
+    "Rangeland": 0.0744434370146547,
+    "Trees": -0.172220661390984,
+    "Water": -0.0294148641662849
+  },
+  "pixel_vs_point_max_abs_diff": 2.979657032220473e-08,
+  "fold_model_sd_median": 0.026957137510180473,
+  "fold_model_sd_p95": 0.05875977408140898,
+  "aoa_threshold": 0.06111299560875133,
+  "aoa_inside_pct": 98.26911122142764,
+  "jenks_breaks": [
+    0.33155322074890137,
+    0.4477751553058624,
+    0.5662370324134827,
+    0.6799218654632568
+  ]
+}

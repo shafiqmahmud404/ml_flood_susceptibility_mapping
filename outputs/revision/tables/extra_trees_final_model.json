@@ -1,0 +1,29 @@
+{
+  "model": "Extra Trees",
+  "best_params": {
+    "min_samples_leaf": 16,
+    "max_features": 0.5,
+    "max_depth": 8
+  },
+  "inner_spatial_cv_ap": 0.4383927807773921,
+  "threshold_max_f1_spatial_oof": 0.4749999999999999,
+  "shap_sanity_mean_by_lulc": {
+    "Built area": -0.0992893797386989,
+    "Crops": 0.1327956413860262,
+    "Flooded vegetation": 0.0486121642780716,
+    "Rangeland": 0.0744434370146547,
+    "Trees": -0.172220661390984,
+    "Water": -0.0294148641662849
+  },
+  "pixel_vs_point_max_abs_diff": 2.979657032220473e-08,
+  "fold_model_sd_median": 0.026957137510180473,
+  "fold_model_sd_p95": 0.05875977408140898,
+  "aoa_threshold": 0.06111299560875133,
+  "aoa_inside_pct": 98.26911122142764,
+  "jenks_breaks": [
+    0.33155322074890137,
+    0.4477751553058624,
+    0.5662370324134827,
+    0.6799218654632568
+  ]
+}

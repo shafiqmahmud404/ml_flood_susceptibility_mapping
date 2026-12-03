@@ -1,0 +1,152 @@
+{
+  "friedman_nemenyi": [
+    {
+      "metric": "average_precision",
+      "chi2": 24.720000000000027,
+      "p_value": 0.0017337450431429264,
+      "critical_difference": 3.7991585910567087,
+      "mean_ranks": {
+        "Extra Trees": 2.6,
+        "CatBoost": 2.9,
+        "Random Forest": 4.8,
+        "AdaBoost": 5.0,
+        "Gradient Boosting": 5.2,
+        "HistGradientBoosting": 5.2,
+        "LightGBM": 5.7,
+        "XGBoost": 6.0,
+        "Decision Tree": 7.6
+      }
+    },
+    {
+      "metric": "roc_auc",
+      "chi2": 32.64000000000004,
+      "p_value": 7.149794870722561e-05,
+      "critical_difference": 3.7991585910567087,
+      "mean_ranks": {
+        "CatBoost": 2.4,
+        "Gradient Boosting": 3.6,
+        "Extra Trees": 3.7,
+        "AdaBoost": 4.4,
+        "HistGradientBoosting": 5.1,
+        "Random Forest": 5.2,
+        "XGBoost": 5.5,
+        "LightGBM": 7.1,
+        "Decision Tree": 8.0
+      }
+    },
+    {
+      "metric": "f1",
+      "chi2": 25.57333333333338,
+      "p_value": 0.0012421531246904918,
+      "critical_difference": 3.7991585910567087,
+      "mean_ranks": {
+        "Extra Trees": 2.7,
+        "AdaBoost": 4.2,
+        "Random Forest": 4.3,
+        "HistGradientBoosting": 4.4,
+        "XGBoost": 4.4,
+        "CatBoost": 4.7,
+        "Gradient Boosting": 5.5,
+        "LightGBM": 7.1,
+        "Decision Tree": 7.7
+      }
+    },
+    {
+      "metric": "mcc",
+      "chi2": 29.066666666666663,
+      "p_value": 0.00030866799293820246,
+      "critical_difference": 3.7991585910567087,
+      "mean_ranks": {
+        "Extra Trees": 2.4,
+        "Random Forest": 3.5,
+        "AdaBoost": 4.2,
+        "CatBoost": 4.2,
+        "XGBoost": 4.7,
+        "Gradient Boosting": 5.3,
+        "HistGradientBoosting": 6.4,
+        "LightGBM": 6.9,
+        "Decision Tree": 7.4
+      }
+    }
+  ],
+  "wilcoxon_top_two": [
+    {
+      "metric": "average_precision",
+      "model_a": "Extra Trees",
+      "model_b": "CatBoost",
+      "mean_difference": 0.004589423788697677,
+      "sd_difference": 0.017263468542168037,
+      "wilcoxon_W": 23.0,
+      "p_value": 0.6953125
+    },
+    {
+      "metric": "roc_auc",
+      "model_a": "Extra Trees",
+      "model_b": "CatBoost",
+      "mean_difference": -0.0024930883065963473,
+      "sd_difference": 0.006324855025272875,
+      "wilcoxon_W": 14.0,
+      "p_value": 0.193359375
+    },
+    {
+      "metric": "f1",
+      "model_a": "Extra Trees",
+      "model_b": "CatBoost",
+      "mean_difference": 0.007856561385873252,
+      "sd_difference": 0.011404247865079747,
+      "wilcoxon_W": 9.0,
+      "p_value": 0.064453125
+    },
+    {
+      "metric": "mcc",
+      "model_a": "Extra Trees",
+      "model_b": "CatBoost",
+      "mean_difference": 0.015334041966076437,
+      "sd_difference": 0.022140408729361242,
+      "wilcoxon_W": 9.0,
+      "p_value": 0.064453125
+    }
+  ],
+  "wilcoxon_rf_vs_xgb": [
+    {
+      "metric": "average_precision",
+      "model_a": "Random Forest",
+      "model_b": "XGBoost",
+      "mean_difference": 0.005136944546479521,
+      "sd_difference": 0.018425524677785257,
+      "wilcoxon_W": 19.0,
+      "p_value": 0.431640625
+    },
+    {
+      "metric": "roc_auc",
+      "model_a": "Random Forest",
+      "model_b": "XGBoost",
+      "mean_difference": 0.0029679646793026706,
+      "sd_difference": 0.006743298642224286,
+      "wilcoxon_W": 16.0,
+      "p_value": 0.275390625
+    },
+    {
+      "metric": "f1",
+      "model_a": "Random Forest",
+      "model_b": "XGBoost",
+      "mean_difference": 0.0011230912681503002,
+      "sd_difference": 0.01097520063397494,
+      "wilcoxon_W": 24.0,
+      "p_value": 0.76953125
+    },
+    {
+      "metric": "mcc",
+      "model_a": "Random Forest",
+      "model_b": "XGBoost",
+      "mean_difference": 0.008685532301917091,
+      "sd_difference": 0.021999438345890156,
+      "wilcoxon_W": 14.0,
+      "p_value": 0.193359375
+    }
+  ],
+  "leakage_gap_mean": {
+    "roc_auc_mean": 0.029644954817495947,
+    "average_precision_mean": 0.045936615374376405
+  }
+}

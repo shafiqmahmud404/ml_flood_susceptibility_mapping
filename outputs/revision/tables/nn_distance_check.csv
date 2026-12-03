@@ -1,0 +1,4 @@
+distribution,median_m,p90_m,W_vs_prediction
+Prediction locations → samples,278.7245466178086,563.3898285598252,0.0
+CV test → training (random CV),264.6517607127531,537.1879939201126,14.721859549100303
+"CV test → training (spatial CV, 10 km blocks)",1941.0867791804146,4136.0888668379575,1854.2086418402846

@@ -1,0 +1,113 @@
+{
+  "crs": "EPSG:32646",
+  "cell_size_m": 30.0,
+  "geotransform": [
+    256713.89879146538,
+    30.0,
+    0.0,
+    2577075.9226432326,
+    0.0,
+    -30.0
+  ],
+  "shape": [
+    4702,
+    3260
+  ],
+  "study_area_km2": 4829.7384,
+  "stream_threshold_cells": 1000,
+  "tan_slope_floor": 0.001,
+  "drainage_density_radius_m": 1000.0,
+  "resampling": {
+    "LULC": "mode (10 m -> 30 m)",
+    "NDVI": "bilinear",
+    "Precipitation": "bilinear (CHIRPS 0.05 deg -> 30 m)",
+    "HAND": "bilinear (computed on native SRTM grid)",
+    "flow accumulation / streams": "nearest"
+  },
+  "layers": {
+    "Elevation": {
+      "missing_in_mask_pct": 0.07306606916846677,
+      "min": -35.0,
+      "median": 8.0,
+      "max": 47.0
+    },
+    "Slope": {
+      "missing_in_mask_pct": 0.07306606916846677,
+      "min": 0.0,
+      "median": 2.109299421310425,
+      "max": 37.711814880371094
+    },
+    "Aspect_sin": {
+      "missing_in_mask_pct": 0.07306606916846677,
+      "min": -1.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "Aspect_cos": {
+      "missing_in_mask_pct": 0.07306606916846677,
+      "min": -1.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "Curvature": {
+      "missing_in_mask_pct": 0.07306606916846677,
+      "min": -264.0,
+      "median": 0.0,
+      "max": 167.0
+    },
+    "TWI": {
+      "missing_in_mask_pct": 0.07276791637410424,
+      "min": 3.70467209815979,
+      "median": 7.801584720611572,
+      "max": 24.068628311157227
+    },
+    "SPI": {
+      "missing_in_mask_pct": 0.07276791637410424,
+      "min": -3.5065579414367676,
+      "median": 1.052789330482483,
+      "max": 15.41100025177002
+    },
+    "Distance_to_River": {
+      "missing_in_mask_pct": 0.0,
+      "min": 0.0,
+      "median": 381.8376770019531,
+      "max": 9952.4521484375
+    },
+    "Drainage_Density": {
+      "missing_in_mask_pct": 0.0,
+      "min": 0.0,
+      "median": 0.5769042372703552,
+      "max": 3.33431077003479
+    },
+    "HAND": {
+      "missing_in_mask_pct": 0.0,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 34.826744079589844
+    },
+    "LULC": {
+      "missing_in_mask_pct": 0.0,
+      "min": 1.0,
+      "median": 5.0,
+      "max": 11.0
+    },
+    "NDVI": {
+      "missing_in_mask_pct": 0.06743843517487406,
+      "min": -0.4871746599674225,
+      "median": 0.583265483379364,
+      "max": 0.8956233263015747
+    },
+    "Precipitation": {
+      "missing_in_mask_pct": 0.0,
+      "min": 2503.013671875,
+      "median": 3237.605224609375,
+      "max": 3656.277099609375
+    },
+    "Distance_to_Road": {
+      "missing_in_mask_pct": 0.0,
+      "min": 0.0,
+      "median": 276.5863342285156,
+      "max": 11372.888671875
+    }
+  }
+}

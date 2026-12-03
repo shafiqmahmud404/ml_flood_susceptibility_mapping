@@ -1,0 +1,11 @@
+{
+  "sampled_points": 15000,
+  "missing_target_dropped": 12,
+  "outside_study_area_dropped": 4,
+  "duplicate_30m_cell_dropped": 25,
+  "final_samples": 14959,
+  "flood_samples": 4098,
+  "non_flood_samples": 10861,
+  "positive_rate": 0.27394879336854067,
+  "rows_with_any_missing_feature": 8
+}

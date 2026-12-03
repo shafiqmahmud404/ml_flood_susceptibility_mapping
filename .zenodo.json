@@ -1,0 +1,13 @@
+{
+  "title": "Code and data for: Spatial Leakage in Flood Susceptibility Mapping: Evidence from Nested Spatial Cross-Validation in the Greater Noakhali Delta, Bangladesh",
+  "upload_type": "software",
+  "description": "<p>Code, sample table, and 30 m conditioning-factor stack for a flood susceptibility study of Greater Noakhali (Noakhali, Lakshmipur, and Feni districts), Bangladesh. The flood inventory is a Sentinel-1 map of the August 2024 flood. The archive contains the scripts for building the factor stack, random and nested spatial block cross-validation of nine tree-based models and four baselines, SHAP interpretation, and the final Extra Trees susceptibility, uncertainty, and area-of-applicability rasters.</p><p>Contents: <code>scripts/</code> and <code>src/</code> (Python code), <code>data/processed_v2/</code> (14,959-sample tables, including the alternative SAR label sets and pre-event predictors), <code>data/stack/</code> (aligned 30 m GeoTIFF factor stack), <code>data/boundary/</code> (study-area boundary), <code>outputs/revision/</code> (cross-validation results, tables, SHAP values, figures), and <code>outputs/rasters/</code> (final maps).</p>",
+  "creators": [
+    {"name": "Mahmud, Shafiq", "affiliation": "Chittagong University of Engineering & Technology"},
+    {"name": "Murad, Golam", "affiliation": "Tulane University"},
+    {"name": "Rahman, Md. Aftabur", "affiliation": "Chittagong University of Engineering & Technology"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["flood susceptibility mapping", "spatial cross-validation", "spatial data leakage", "machine learning", "Sentinel-1", "Bangladesh"]
+}

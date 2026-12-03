@@ -1,0 +1,14 @@
+﻿{'sampled_points': 15000, 'missing_target_dropped': 12, 'outside_study_area_dropped': 4, 'duplicate_30m_cell_dropped': 25, 'final_samples': 14959, 'flood_samples': 4098, 'non_flood_samples': 10861, 'positive_rate': 0.27394879336854067, 'rows_with_any_missing_feature': 8}
+{'Noakhali': 4990, 'Lakshmipur': 4988, 'Feni': 4981}
+[district] Random Forest          fold 0: AUC 0.601 AP 0.397 (112.2s, buffer removed 300)
+[district] Random Forest          fold 1: AUC 0.713 AP 0.392 (103.8s, buffer removed 448)
+[district] Random Forest          fold 2: AUC 0.575 AP 0.286 (101.9s, buffer removed 1782)
+[district] Extra Trees            fold 0: AUC 0.595 AP 0.392 (34.1s, buffer removed 300)
+[district] Extra Trees            fold 1: AUC 0.727 AP 0.436 (38.0s, buffer removed 448)
+[district] Extra Trees            fold 2: AUC 0.569 AP 0.281 (38.7s, buffer removed 1782)
+[district] XGBoost                fold 0: AUC 0.602 AP 0.398 (21.5s, buffer removed 300)
+[district] XGBoost                fold 1: AUC 0.702 AP 0.391 (23.4s, buffer removed 448)
+[district] XGBoost                fold 2: AUC 0.559 AP 0.276 (22.0s, buffer removed 1782)
+[district] CatBoost               fold 0: AUC 0.599 AP 0.393 (408.9s, buffer removed 300)
+[district] CatBoost               fold 1: AUC 0.714 AP 0.409 (467.5s, buffer removed 448)
+[district] CatBoost               fold 2: AUC 0.582 AP 0.293 (352.2s, buffer removed 1782)
